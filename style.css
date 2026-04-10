@@ -1,0 +1,81 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+img {
+  height: 25px;
+  display: block;
+  max-width: 100%;
+  opacity: 0;
+}
+html {
+  background: url(./img/background.jpg);
+  background-size: cover;/* faz a imagem cobrir toda a tela */
+  background-position: center; /* centraliza a imagem */
+  background-repeat: no-repeat; /* evita repetição */
+  height: 100%;
+  width: 100vw; /* garante altura total da tela */
+}
+body {
+  font-family: "Roboto Flex", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.container {
+  background-color: #c9e0df; /*personalizar*/
+  width: 500px;   /*adicionar largura*/
+  border-radius: 10px; /* arrendondar as bordas*/
+  padding: 20px; /*espacamento*/
+  /*margin-left: auto;
+  margin-right: auto;
+  margin-top: 250px; criar atalho para economizar linha */
+  margin: 250px auto 0;
+}
+.input-tarefa {
+  border: none; /*primeira coisa e tirar a borda*/
+  border-radius: 5px; /* arrendondar cantos*/
+  width: 320px;
+  height: 30px;
+  padding-left: 10px;
+}
+.button-add-tarefa {
+  border: none;
+  border-radius: 5px;/*arrendondar igual a barra*/
+  height: 30px;
+  background-color: #501f88;/*cor do button*/
+  color: white;
+  font-size: 17px;
+  padding: 0 15px; /* em cima o padding zero e nas laterais 15px*/
+  float: right; /*jogar o button para a direita*/
+  cursor: pointer; /*fica a maozinha ao colocar o mouse em cima*/
+  font-weight: 600;
+}
+.button-add-tarefa:hover {
+  opacity: 0.8;
+}
+
+.button-add-tarefa:active {
+  opacity: 0.6;
+}
+.lista-tarefa{
+  width: 100%; /*me certificar de que ela vai ocupar a linha inteira*/
+  list-style: none; /* nao quero que as bolinhas da lista aparecam */
+  margin-top: 20px; /* adicionar para a lista n ficar colada na barra*/
+}
+.item-tarefa {
+  background-color: #eaf5f5;
+  box-shadow: 1px 4px 10px rgba(0, 0, 0, 0.2);
+  display: flex;/*separar os itens pois estavam juntos*/
+  height: 40px;
+  align-items: center;/*colocar todos ao centro*/
+  justify-content: space-between;/*cria um espaco entre os itens com o between eles ficam totalmente separados nas pontas*/
+  padding: 0 15px;/*em cima e embaixo zero e dos lados 15px*/
+  border-radius: 5px;/*arrendondar*/
+  margin-bottom: 20px;/*para n ficarem grudados*/
+  cursor: pointer; /*adicionado para quando o item passar na tela*/
+}
+.item-tarefa:hover img {
+  opacity: 1; 
+  transition: opacity 0.5s ease-in-out; /* (em quem tem que ser feito o efeito? no opacity… por quanto tempo? 0.5s) (ease-in-out — entrada e saida do mouse)*/
+  }

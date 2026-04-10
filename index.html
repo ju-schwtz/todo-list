@@ -1,0 +1,39 @@
+<!DOCTYPE html> <!--arquivo dizendo que é HTML versão 5-->
+<html lang="pt-br"> <!-- ela envolve todo o nosso site, tudo fica dentro dela lang = site esta em portugues-->
+
+<head> <!-- (PARTE INVISIVEL) essa parte n aparece para o usuario - guarda configuraçoes do sitee-->
+    <meta charset="UTF-8"> <!--isso serve para garantir que os acentos funcionem -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!--faz com que o site funcione bem com os
+    celulares - deixa o site responsivo  -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,wght,XOPQ,XTRA,YOPQ,YTDE,YTFI,YTLC,YTUC@8..144,100..1000,96,468,79,-203,738,514,712&display=swap"
+        rel="stylesheet">
+    <title>To-do List</title> <!--esse e o nome que aparece na aba do navegador-->
+
+</head>
+
+<body>
+    <div class="container">
+        <input class="input-tarefa" placeholder="O que tenho que fazer...">
+        <button class="button-add-tarefa">Adicionar</button>
+
+        <ul class="lista-tarefa">
+            <li class="item-tarefa">
+                <img src="./img/verificado.png" alt="tarefa verificada">
+                <p>Revisao de HTML e CSS</p>
+                <img src="./img/excluir.png" alt="excluir tarefa">
+            </li>
+            <li class="item-tarefa">
+                <img src="./img/verificado.png" alt="tarefa verificada">
+                <p>Prova dia 16/04/2026</p>
+                <img src="./img/excluir.png" alt="excluir tarefa">
+            </li>
+        </ul>
+
+    </div>
+</body>
+
+</html> <!-- finalizacao da estrutura html -->
